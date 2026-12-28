@@ -10,8 +10,8 @@ jobs:
           python-version: '3.x'
       - name: Install dependencies
         run: |
-          pip install -r requirements.txt
-          pip install -e .
+          pip install --upgrade pip
+          pip install -e . --group dev
       - name: Verify package import
         run: python -c "import scriptoria"
       - name: Run tests
